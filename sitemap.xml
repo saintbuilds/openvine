@@ -3,6 +3,10 @@
 <url><loc>https://prismapi.vercel.app/</loc><priority>1.0</priority></url>
 <url><loc>https://prismapi.vercel.app/categories/</loc><priority>0.8</priority></url>
 <url><loc>https://prismapi.vercel.app/submit/</loc><priority>0.5</priority></url>
+<url><loc>https://prismapi.vercel.app/about/</loc><priority>0.5</priority></url>
+<url><loc>https://prismapi.vercel.app/privacy/</loc><priority>0.5</priority></url>
+<url><loc>https://prismapi.vercel.app/terms/</loc><priority>0.5</priority></url>
+<url><loc>https://prismapi.vercel.app/status/</loc><priority>0.5</priority></url>
 <url><loc>https://prismapi.vercel.app/category/animals/</loc><priority>0.8</priority></url>
 <url><loc>https://prismapi.vercel.app/category/anime/</loc><priority>0.8</priority></url>
 <url><loc>https://prismapi.vercel.app/category/art-design/</loc><priority>0.8</priority></url>
