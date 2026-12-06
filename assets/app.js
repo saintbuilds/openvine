@@ -201,6 +201,115 @@
       });
     });
   }
+  // ---- Hero stats count up once, when the hero first enters the viewport.
+  // The final numbers are already in the HTML, so reduced-motion visitors
+  // (and anyone without IntersectionObserver) just see them as they are.
+  // Mirrors the artifact's countUpStats.
+  var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function countUpStats(){
+    var stats = document.querySelector(".hero .stats");
+    if(!stats) return;
+    var els = stats.querySelectorAll("b[data-count]");
+    if(!els.length || reducedMotion || !("IntersectionObserver" in window) ||
+        !window.requestAnimationFrame) return;
+    els.forEach(function(el){ el.textContent = "0"; });
+    var started = false;
+    function run(){
+      if(started) return;
+      started = true;
+      var duration = 1000, t0 = null;
+      function frame(t){
+        if(t0 === null) t0 = t;
+        var p = Math.min((t - t0) / duration, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        els.forEach(function(el){
+          var target = parseInt(el.getAttribute("data-count"), 10);
+          el.textContent = Math.round(target * eased).toLocaleString("en-US");
+        });
+        if(p < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ io.disconnect(); run(); }
+      });
+    }, {threshold: 0.2});
+    io.observe(stats);
+  }
+  // ---- Hero Try it: one verified entry, runnable from the hero.
+  // Same 15 second timeout and honest error states as the API page
+  // (mirrors the artifact's wireTryIt with the hero's own button, result
+  // box, reset label and error tail).
+  var heroTryBtn = document.getElementById("hero-try-btn");
+  if(heroTryBtn){
+    heroTryBtn.addEventListener("click", function(){
+      var url = heroTryBtn.getAttribute("data-url");
+      var out = document.getElementById("hero-try-result");
+      if(!url || !out || heroTryBtn.disabled) return;
+      heroTryBtn.disabled = true;
+      heroTryBtn.textContent = "Trying\u2026";
+      out.hidden = false;
+      out.setAttribute("aria-busy", "true");
+      var host = url;
+      try { host = new URL(url).host; } catch(_){}
+      out.innerHTML = '<div class="try-status"><span class="try-spinner" aria-hidden="true"></span>' +
+        "<span><b>Sending request</b> to " + esc(host) + "\u2026</span></div>";
+      var started = Date.now(), timedOut = false, timer = null, controller = null;
+      if(window.AbortController){
+        controller = new AbortController();
+        timer = setTimeout(function(){ timedOut = true; controller.abort(); }, 15000);
+      }
+      var opts = {};
+      if(controller) opts.signal = controller.signal;
+      function elapsed(){ return (Date.now() - started).toLocaleString("en-US") + " ms"; }
+      function reset(){
+        if(timer) clearTimeout(timer);
+        if(!document.contains(heroTryBtn)) return;
+        heroTryBtn.disabled = false;
+        heroTryBtn.textContent = "Run it again";
+        out.removeAttribute("aria-busy");
+      }
+      fetch(url, opts)
+        .then(function(response){
+          return response.text().then(function(text){
+            return {response: response, text: text};
+          });
+        })
+        .then(function(res){
+          if(!document.contains(out)) return;
+          var body = res.text, kind = "text";
+          try { body = JSON.stringify(JSON.parse(res.text), null, 2); kind = "JSON"; }
+          catch(_){ /* not JSON: show the raw text as it arrived */ }
+          if(!body) body = "(empty response)";
+          var truncated = body.length > 30000;
+          if(truncated) body = body.slice(0, 30000);
+          var ok = res.response.ok;
+          out.innerHTML =
+            '<div class="try-status"><span class="' + (ok ? "ok" : "bad") + '">HTTP ' +
+            res.response.status + (res.response.statusText ? " " + esc(res.response.statusText) : "") + "</span>" +
+            '<span class="mono">' + elapsed() + " \u00b7 " + kind +
+            (truncated ? " \u00b7 showing first 30,000 characters" : "") + "</span></div>" +
+            '<pre class="try-body">' + esc(body) + "</pre>";
+        })
+        .catch(function(){
+          if(!document.contains(out)) return;
+          var why = timedOut
+            ? "<p><strong>The API didn\u2019t answer within 15 seconds.</strong> " +
+              "It may be slow or down right now. Try again in a moment.</p>"
+            : "<p><strong>The request didn\u2019t complete.</strong> The API may be blocking " +
+              "browser requests (CORS), be offline, or your connection dropped. " +
+              "CORS here was read from the docs page, so the endpoint itself can still refuse.</p>";
+          out.innerHTML =
+            '<div class="try-status"><span class="bad">Request failed</span>' +
+            '<span class="mono">' + elapsed() + "</span></div>" +
+            '<div class="try-error">' + why +
+            "<p>Its page has fetch and cURL snippets for running the same request " +
+            "from your own code or a terminal, where CORS doesn\u2019t apply.</p></div>";
+        })
+        .then(reset, reset);
+    });
+  }
   // ---- Submit form -> mailto
   var submitForm = document.getElementById("submit-form");
   if(submitForm){
@@ -230,4 +339,5 @@
         encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     });
   }
+  countUpStats();
 })();

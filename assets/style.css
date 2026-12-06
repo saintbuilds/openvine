@@ -185,4 +185,48 @@ form.std .hint{font-size:13px;color:var(--muted);margin:4px 0 0}
   .picks-strip{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}}
 @media (max-width:620px){.picks-panel{display:none}
   .stats{gap:18px}.stat b{font-size:24px}}
+/* ---------- hero try-it card: one real entry, runnable from the hero ----------
+   Mirrors the artifact's .hero-try + .sample + .try-* rules, adapted to this
+   export's variables (--surface, --good). */
+.hero-try{margin-top:22px;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:18px 20px 16px;position:relative;overflow:hidden}
+.hero-try::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--good)}
+.hero-try-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.hero-try h2{font-size:15px;font-weight:800;letter-spacing:.02em;color:var(--good);margin:0}
+.hero-try-name{display:flex;align-items:center;gap:11px;margin:12px 0 0;min-width:0}
+.hero-try-name h3{font-size:19px;font-weight:750;letter-spacing:-.01em;line-height:1.25;margin:0;overflow-wrap:anywhere}
+.hero-try-cat{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--muted)}
+.hero-try-desc{font-size:15px;color:#33363b;margin:7px 0 0}
+.hero-try .sample{margin-top:13px}
+@media (max-width:640px){.hero-try{padding:16px 16px 14px}}
+.sample{border:1px solid var(--line);border-radius:9px;background:var(--paper);padding:13px 14px}
+.sample code{font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.55;overflow-wrap:anywhere;display:block}
+.sample-actions{display:flex;gap:8px;margin-top:11px;flex-wrap:wrap}
+.sample-actions button,.sample-actions a{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;
+  padding:9px 15px;min-height:42px;font-size:14px;font-weight:600;text-decoration:none;
+  display:inline-flex;align-items:center;
+}
+.sample-actions button:hover,.sample-actions a:hover{border-color:var(--muted)}
+.sample-actions .try-btn{background:var(--ink);border-color:var(--ink);color:#fff;padding-left:20px;padding-right:20px}
+.sample-actions .try-btn:hover{background:#000;border-color:#000}
+.sample-actions .try-btn:disabled{opacity:.55;cursor:wait}
+.try-result{margin-top:14px;border:1px solid var(--line);border-radius:9px;background:#fffefb;overflow:hidden}
+.try-result[hidden]{display:none}
+.try-status{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;
+  padding:11px 14px;border-bottom:1px solid var(--line);font-size:13.5px;color:#33363b}
+.try-status b{font-weight:700;color:var(--ink)}
+.try-status .ok{color:var(--good);font-weight:700}
+.try-status .bad{color:#8a3324;font-weight:700}
+.try-status .mono{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
+.try-spinner{width:15px;height:15px;flex:none;border-radius:50%;
+  border:2px solid var(--line);border-top-color:var(--ink);animation:try-spin .7s linear infinite}
+@keyframes try-spin{to{transform:rotate(360deg)}}
+.try-body{margin:0;padding:14px;max-height:440px;overflow:auto;
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px;line-height:1.6;color:var(--ink);
+  white-space:pre-wrap;overflow-wrap:anywhere}
+.try-error{padding:14px;font-size:14.5px;line-height:1.55;color:#6d2a1e;background:#fdf3ef}
+.try-error p{margin:0}
+.try-error p+p{margin-top:8px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
