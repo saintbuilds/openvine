@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prism-smn6.vercel.app/sitemap.xml
