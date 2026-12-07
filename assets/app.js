@@ -102,6 +102,13 @@
     homeSearch.addEventListener("input", function(){
       clearTimeout(deb); deb = setTimeout(onFilter, 200);
     });
+    document.querySelectorAll("[data-q]").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        homeSearch.value = btn.getAttribute("data-q");
+        homeSearch.dispatchEvent(new Event("input"));
+        homeSearch.focus();
+      });
+    });
     ["cors-only","sort","cat"].forEach(function(id){
       var el = document.getElementById(id);
       if(el) el.addEventListener("change", onFilter);
