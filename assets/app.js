@@ -318,8 +318,8 @@
       var g = function(id){ var el = document.getElementById(id); return el ? el.value.trim() : ""; };
       var name = g("f-name"), docs = g("f-docs"), desc = g("f-desc"),
           cat = g("f-cat"), auth = g("f-auth");
-      var subject = "[PRISM] API submission: " + name;
-      var body = "Hi,\n\nI\u2019d like to suggest an API for PRISM.\n\n" +
+      var subject = "[OPENVINE] API submission: " + name;
+      var body = "Hi,\n\nI\u2019d like to suggest an API for OPENVINE.\n\n" +
         "Name: " + name + "\nDocumentation URL: " + docs + "\nDescription: " + desc +
         "\nCategory: " + cat + "\nAuthentication: " + auth + "\n\nThanks!";
       window.location.href = "mailto:smnalfrz@gmail.com?subject=" +
@@ -331,10 +331,10 @@
   if(reportBtn){
     reportBtn.addEventListener("click", function(){
       var d = reportBtn.dataset;
-      var subject = "[PRISM] Dead API report: " + d.name;
-      var body = "Hi,\n\nThis API listing on PRISM looks dead. It no longer answers.\n\n" +
+      var subject = "[OPENVINE] Dead API report: " + d.name;
+      var body = "Hi,\n\nThis API listing on OPENVINE looks dead. It no longer answers.\n\n" +
         "API: " + d.name + "\nDocumentation URL: " + d.docs + "\nCategory: " + d.cat +
-        "\nLast checked by PRISM: " + d.checked + " (" + d.iso + ")\n\nWhat I saw:";
+        "\nLast checked by OPENVINE: " + d.checked + " (" + d.iso + ")\n\nWhat I saw:";
       window.location.href = "mailto:smnalfrz@gmail.com?subject=" +
         encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     });
