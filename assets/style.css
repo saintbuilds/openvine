@@ -200,6 +200,14 @@ table.meta{width:100%;border-collapse:collapse;font-size:14.5px}
 table.meta th{text-align:left;font-weight:600;color:var(--muted);padding:8px 14px 8px 0;vertical-align:top;white-space:nowrap;width:38%}
 table.meta td{padding:8px 0;color:var(--ink);border-top:1px solid var(--line);overflow-wrap:anywhere}
 table.meta tr:first-child th,table.meta tr:first-child td{border-top:0}
+.scroll-x{overflow-x:auto}
+table.grave{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
+table.grave th{text-align:left;font-weight:700;color:var(--muted);font-size:12px;
+  letter-spacing:.06em;text-transform:uppercase;padding:8px 12px 8px 0;
+  border-bottom:1px solid var(--line);white-space:nowrap}
+table.grave td{padding:9px 12px 9px 0;border-top:1px solid var(--line);
+  vertical-align:top;overflow-wrap:anywhere}
+table.grave tr:first-child td{border-top:0}
 .crumbs{font-size:13px;color:var(--muted);margin:18px 0 0}
 .crumbs a{color:var(--muted)}
 .pagehero{padding:26px 0 6px}
