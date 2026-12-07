@@ -34,7 +34,7 @@ Each entry is tested against its own docs and a live sample request. Entries are
 
 ## Submit or report an API
 
-- To suggest an API, use the Submit link on the site or email smnalfrz@gmail.com.
+- To suggest an API, use the Submit link on the site or email hello.openvine@gmail.com.
 - To report a dead API or a wrong entry, use the Report link on any API page or the same email address.
 
 ## For maintainers
