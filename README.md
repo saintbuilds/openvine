@@ -1,18 +1,30 @@
-# OPENVINE
+<p align="center">
+  <img src=".github/images/openvine-wordmark.png#gh-light-mode-only" width="360" alt="OPENVINE">
+  <img src=".github/images/openvine-icon.png#gh-dark-mode-only" width="120" alt="OPENVINE">
+</p>
 
-A registry of free public APIs that need no key, checked one by one instead of copied from list to list.
+<p align="center">
+  <a href="https://openvine.vercel.app"><img src="https://img.shields.io/badge/key-not%20required-brightgreen" alt="No key required"></a>
+  <a href="https://openvine.vercel.app"><img src="https://img.shields.io/badge/re--checked-weekly-blue" alt="Re-checked weekly"></a>
+</p>
 
-Live site: https://openvine.vercel.app
+<p align="center">A registry of free public APIs that need no key, checked one by one instead of copied from list to list.</p>
+
+<p align="center">Live site: <a href="https://openvine.vercel.app">https://openvine.vercel.app</a></p>
+
+![OPENVINE in a browser](.github/images/openvine-preview.png)
 
 ## The catalog
 
 Counts from the last full re-check, 7 December 2026. They change with each weekly re-check.
 
-- 1,311 APIs live, in 51 categories
-- 679 with a tested sample request
-- 595 tryable in the browser (sample request plus CORS open)
-- 780 CORS open
-- 232 removed from the catalog
+|  |  |
+|---|---|
+| APIs live, in 51 categories | 1,311 |
+| With a tested sample request | 679 |
+| Tryable in the browser (sample request plus CORS open) | 595 |
+| CORS open | 780 |
+| Removed from the catalog | 232 |
 
 Health scores run 0 to 100 and come only from real measurements: whether the docs answer, whether a sample request answers, latency, and CORS. 503 Excellent, 789 Good, 19 Fair, median 75.
 
