@@ -25,7 +25,7 @@
       '">Health ' + e.health_score + ' \u00b7 ' + esc(e.health_label) + "</span>" +
       '<span class="badge">No key</span><span class="badge">HTTPS</span>' +
       (e.cors ? '<span class="badge">CORS open</span>' : "") +
-      (e.daily ? '<a class="badge" href="/checked-daily/">Checked daily</a>' : "");
+      (e.daily ? '<a class="badge daily" href="/checked-daily/">Checked daily</a>' : "");
     var icon = fav
       ? '<img class="fav" src="' + fav + '" alt="" loading="lazy">'
       : '<span class="tile">' + esc(initials(e.name)) + "</span>";
