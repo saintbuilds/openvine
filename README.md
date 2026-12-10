@@ -14,6 +14,24 @@
 
 ![OPENVINE in a browser](.github/images/openvine-preview.png)
 
+## MCP server
+
+The same verified catalog is available to AI assistants as an MCP server. It has three tools, `search_apis`, `get_api`, and `list_categories`, plus an `openvine://stats` resource. Everything is read-only and needs no key.
+
+Use the hosted endpoint in any client that supports remote MCP servers:
+
+```
+https://openvine-mcp.vercel.app/mcp
+```
+
+Or run it locally:
+
+```bash
+npx openvine-mcp
+```
+
+Source: [saintbuilds/openvine-mcp](https://github.com/saintbuilds/openvine-mcp). Package: [openvine-mcp on npm](https://www.npmjs.com/package/openvine-mcp). Listed on the Official MCP Registry as `io.github.saintbuilds/openvine-mcp`.
+
 ## The catalog
 
 Counts from the last full re-check, 7 December 2026. They change with each weekly re-check.
