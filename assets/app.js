@@ -1,6 +1,23 @@
 
 (function(){
   "use strict";
+  // ---- theme toggle (choice stored, system preference is the default)
+  var themeBtn = document.getElementById("theme-toggle");
+  function syncThemeBtn(){
+    if(!themeBtn) return;
+    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    themeBtn.textContent = dark ? "Light" : "Dark";
+    themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
+  }
+  if(themeBtn){
+    syncThemeBtn();
+    themeBtn.addEventListener("click", function(){
+      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("openvine-theme", next); } catch(_){}
+      syncThemeBtn();
+    });
+  }
   var DATA_URL = "/assets/data.json";
   var dataPromise = null;
   function loadData(){
@@ -55,6 +72,9 @@
     var emptyEl = document.getElementById("empty-state");
     var pagerEl = document.getElementById("pager");
     var favMap = window.PRISM_FAV || {};
+    var statusEl = document.getElementById("search-status");
+    var scrolledForSearch = false;
+    function setStatus(msg){ if(statusEl) statusEl.textContent = msg; }
     var baseOrder = null;
     function favFor(e){
       var dom = "";
@@ -88,6 +108,8 @@
         location.reload();
         return;
       }
+      document.body.classList.toggle("searching", !!q);
+      if(q) setStatus("Searching for “" + q + "”…");
       loadData().then(function(all){
         var toks = tokens(q);
         var list = all.filter(function(e){
@@ -98,9 +120,23 @@
         });
         titleEl.textContent = q ? "Search results" : "All APIs";
         render(applySort(list, sort));
+        if(q){
+          setStatus(list.length
+            ? list.length.toLocaleString("en-US") + (list.length === 1 ? " API" : " APIs") +
+              " found for “" + q + "”, right below."
+            : "No APIs found for “" + q + "”. Try a shorter search.");
+          if(!scrolledForSearch){
+            scrolledForSearch = true;
+            titleEl.scrollIntoView({behavior:"smooth", block:"start"});
+          }
+        } else { setStatus(""); scrolledForSearch = false; }
       });
     }
     homeSearch.addEventListener("input", function(){
+      var q = homeSearch.value.trim();
+      document.body.classList.toggle("searching", !!q);
+      if(q) setStatus("Searching for “" + q + "”…");
+      else { setStatus(""); scrolledForSearch = false; }
       clearTimeout(deb); deb = setTimeout(onFilter, 200);
     });
     document.querySelectorAll("[data-q]").forEach(function(btn){
