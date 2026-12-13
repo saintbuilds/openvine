@@ -1,6 +1,6 @@
 
 :root{
-  --paper:#EEEFE9; --surface:#FFFFFF; --ink:#0B1530; --body:#33415C; --muted:#6B7280;
+  --paper:#EEEFE9; --surface:#FFFFFF; --ink:#0B1530; --body:#33415C; --muted:#596273;
   --ease:cubic-bezier(.22,1,.36,1);
   --line:#D8D8CC; --accent:#1A5FD8; --accent-ink:#1748B5;
   --cta:#F54E00; --cta-hover:#D94300;
@@ -9,6 +9,8 @@
   --shadowc:#0B1530; --ink-solid:#0B1530; color-scheme:light;
 }
 *{box-sizing:border-box}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:50;border-radius:0 0 10px 0;font-weight:700}
+.skip-link:focus{left:0}
 html{scroll-behavior:smooth}
 body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);
   font-family:Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -56,6 +58,7 @@ nav.main a:hover{border-color:var(--ink);background:var(--surface);box-shadow:3p
 @keyframes vine-sway-front{from{transform:rotate(.8deg) translate(3px,-2px)}to{transform:rotate(-1.3deg) translate(-8px,10px)}}
 .hero-eyebrow,.hero p.lede,.hero .searchbar{position:relative;z-index:1}
 @media (max-width:900px){.hero-vine{width:min(300px,62vw);right:-80px;top:20px;opacity:.92}}
+@media (max-width:480px){.hero h1{font-size:clamp(34px,11vw,44px)}}
 .stat-chips{display:flex;gap:12px;justify-content:flex-start;flex-wrap:wrap;margin:22px 0 4px}
 .stat-chip{padding:12px 18px;border:1.5px solid var(--ink);border-radius:14px;
   background:var(--surface);font-size:13.5px;font-weight:600;color:var(--ink);

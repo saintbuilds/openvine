@@ -117,7 +117,10 @@
   var dataPromise = null;
   function loadData(){
     if(!dataPromise){
-      dataPromise = fetch(DATA_URL).then(function(r){ return r.json(); });
+      dataPromise = fetch(DATA_URL).then(function(r){
+        if(!r.ok) throw new Error("data " + r.status);
+        return r.json();
+      }).catch(function(err){ dataPromise = null; throw err; });
     }
     return dataPromise;
   }
@@ -166,15 +169,14 @@
     var titleEl = document.getElementById("results-title");
     var emptyEl = document.getElementById("empty-state");
     var pagerEl = document.getElementById("pager");
-    var favMap = window.PRISM_FAV || {};
     var statusEl = document.getElementById("search-status");
     var scrolledForSearch = false;
     function setStatus(msg){ if(statusEl) statusEl.textContent = msg; }
-    var baseOrder = null;
+    var baseGrid = grid.innerHTML;
+    var baseCount = countEl.textContent;
+    var baseTitle = titleEl.textContent;
     function favFor(e){
-      var dom = "";
-      try { dom = new URL(e.docs_url).hostname.replace(/^www\./,""); } catch(_){}
-      return favMap[dom] ? "/assets/favicons/" + favMap[dom] : null;
+      return e.favicon ? "/assets/favicons/" + e.favicon : null;
     }
     function applySort(list, sort){
       var l = list.slice();
@@ -189,23 +191,31 @@
         return;
       }
       emptyEl.style.display = "none"; if(pagerEl) pagerEl.style.display = "none";
-      countEl.textContent = list.length.toLocaleString("en-US") + " APIs";
+      countEl.textContent = list.length.toLocaleString("en-US") + " APIs" +
+        (list.length > 48 ? " (showing first 48, refine your search)" : "");
       grid.innerHTML = list.slice(0, 48).map(function(e){ return cardHTML(e, favFor(e)); }).join("");
     }
     var deb = null;
+    var filterSeq = 0;
     function onFilter(){
+      var seq = ++filterSeq;
       var q = homeSearch.value.trim();
       var corsOnly = document.getElementById("cors-only") &&
         document.getElementById("cors-only").checked;
       var sort = document.getElementById("sort") ? document.getElementById("sort").value : "curated";
       var cat = document.getElementById("cat") ? document.getElementById("cat").value : "all";
-      if(!q && !corsOnly && cat === "all"){
-        location.reload();
+      if(!q && !corsOnly && cat === "all" && sort === "curated"){
+        grid.innerHTML = baseGrid; countEl.textContent = baseCount;
+        titleEl.textContent = baseTitle;
+        emptyEl.style.display = "none"; if(pagerEl) pagerEl.style.display = "";
+        document.body.classList.remove("searching"); setStatus("");
+        scrolledForSearch = false;
         return;
       }
       document.body.classList.toggle("searching", !!q);
       if(q) setStatus("Searching for “" + q + "”…");
       loadData().then(function(all){
+        if(seq !== filterSeq) return;
         var toks = tokens(q);
         var list = all.filter(function(e){
           if(toks.length && !matchEntry(e, toks)) return false;
@@ -225,6 +235,9 @@
             titleEl.scrollIntoView({behavior:"smooth", block:"start"});
           }
         } else { setStatus(""); scrolledForSearch = false; }
+      }).catch(function(){
+        if(seq === filterSeq)
+          setStatus("Search data failed to load. Check your connection and type again.");
       });
     }
     homeSearch.addEventListener("input", function(){
@@ -278,7 +291,8 @@
       var target = document.getElementById(btn.getAttribute("data-copy"));
       if(!target) return;
       var text = target.textContent;
-      function done(){ btn.textContent = "Copied"; setTimeout(function(){ btn.textContent = "Copy"; }, 1500); }
+      var origLabel = btn.textContent;
+      function done(){ btn.textContent = "Copied"; setTimeout(function(){ btn.textContent = origLabel; }, 1500); }
       if(navigator.clipboard && navigator.clipboard.writeText){
         navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
       } else { fallback(); }

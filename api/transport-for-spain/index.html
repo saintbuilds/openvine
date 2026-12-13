@@ -5,10 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Transport for Spain | OPENVINE</title>
 <meta name="description" content="Transport for Spain: Public trains of Spain No key needed, checked live.">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/openvine-icon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/openvine-icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OPENVINE">
+<meta property="og:title" content="Transport for Spain | OPENVINE">
+<meta property="og:description" content="Transport for Spain: Public trains of Spain No key needed, checked live.">
+<meta property="og:image" content="https://openvine.vercel.app/assets/openvine-icon-512.png">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20261213e">
+<link rel="stylesheet" href="/assets/style.css?v=20261213f">
 <link rel="canonical" href="https://openvine.vercel.app/api/transport-for-spain/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "Transport for Spain", "description": "Public trains of Spain", "url": "https://data.renfe.com/api/1/util/snippet/api_info.html?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a", "applicationCategory": "Transportation"}</script>
 <script>window.PRISM_SAMPLE = "https://data.renfe.com/api/3/action/datastore_search?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a&limit=5";</script>
@@ -16,8 +24,9 @@
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site"><div class="wrap header-in"><a class="brand" href="/" aria-label="OPENVINE home"><img class="wordmark-img" src="/assets/openvine-wordmark.png" alt="OPENVINE" width="112" height="38"></a><nav class="main"><a href="/">Browse</a><a href="/categories/">Categories</a><a href="/verification/">How we check</a><a href="/submit/">Submit an API</a></nav></div></header>
-<main class="wrap">
+<main class="wrap" id="main">
 <p class="crumbs"><a href="/">All APIs</a> / <a href="/category/transportation/">Transportation</a> / Transport for Spain</p><div class="pagehero"><p class="catline">Transportation</p><h1>Transport for Spain</h1><p>Public trains of Spain</p><div class="badges"><span class="badge health">Health 65 · Good</span><span class="badge">No key</span><span class="badge">HTTPS</span><a class="badge daily" href="/checked-daily/">Checked daily</a></div></div><section class="block"><h2>Documentation</h2><p><a class="btn" href="https://data.renfe.com/api/1/util/snippet/api_info.html?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a" target="_blank" rel="noopener">Read the docs ↗</a></p><p class="mono">https://data.renfe.com/api/1/util/snippet/api_info.html?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a</p></section><section class="block"><h2>Sample request</h2><p class="intro">This API has a sample request, but it can’t be run from a browser: the endpoint did not allow cross-origin calls when we checked. Copy the request below and run it from your own code or a terminal instead.</p></section><section class="block"><h2>Try it in code</h2><p class="intro">The same sample request, ready to paste into your own code.</p><div class="snippets"><div><div class="sniphead"><b>JavaScript (fetch)</b><button class="copybtn" data-copy="fetch-snip">Copy</button></div><pre id="fetch-snip">fetch(&#x27;https://data.renfe.com/api/3/action/datastore_search?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a&amp;limit=5&#x27;)</pre></div><div><div class="sniphead"><b>cURL</b><button class="copybtn" data-copy="curl-snip">Copy</button></div><pre id="curl-snip">curl &#x27;https://data.renfe.com/api/3/action/datastore_search?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a&amp;limit=5&#x27;</pre></div><div><div class="sniphead"><b>Python (requests)</b><button class="copybtn" data-copy="python-snip">Copy</button></div><pre id="python-snip">import requests
 
 r = requests.get(&quot;https://data.renfe.com/api/3/action/datastore_search?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a&amp;limit=5&quot;)
@@ -25,6 +34,6 @@ print(r.json())</pre></div></div></section><section class="block"><h2>Health sco
 </main>
 
 <footer class="site-footer"><div class="wrap"><div class="site-footer-grid"><div class="site-footer-brand"><a class="brand" href="/" aria-label="OPENVINE home"><span class="wordmark">OPENVINE</span></a><p class="foot-tagline">Free APIs, checked one by one.</p><p>A registry of free public APIs that need no key. Every entry was checked before listing.</p></div><nav aria-label="Site"><h2>Site</h2><ul><li><a href="/about/">About</a></li><li><a href="/faq/">FAQ</a></li><li><a href="mailto:hello.openvine@gmail.com">Contact</a></li><li><a href="/status/">Status</a></li><li><a href="/verification/">Verification</a></li><li><a href="/compare/">Compare</a></li><li><a href="/changelog/">Changelog</a></li><li><a href="/graveyard/">Graveyard</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></nav><nav aria-label="Legal"><h2>Legal</h2><ul><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Service</a></li></ul></nav><nav aria-label="Elsewhere"><h2>Elsewhere</h2><ul><li><a href="https://github.com/saintbuilds/openvine" target="_blank" rel="noopener noreferrer">GitHub</a></li><li><a href="https://www.instagram.com/getopenvine/" target="_blank" rel="noopener noreferrer">Instagram @getopenvine</a></li></ul></nav></div><div class="site-footer-base"><span>Copyright © 2026 OPENVINE</span><span>Maintained by S/A</span></div></div></footer>
-<script src="/assets/app.js?v=20261213e" defer></script>
+<script src="/assets/app.js?v=20261213f" defer></script>
 </body>
 </html>
