@@ -36,6 +36,7 @@
       '<div class="top"><span>' + esc(e.category) + "</span><span>" + e.latency_ms + " ms</span></div>" +
       "<h3>" + icon + '<a href="/api/' + e._slug + '/">' + esc(e.name) + "</a></h3>" +
       '<p class="desc">' + esc(e.description) + "</p>" +
+      '<div class="healthbar" aria-hidden="true"><span style="width:' + e.health_score + '%"></span></div>' +
       '<div class="badges">' + badges + "</div>" +
       '<div class="foot"><span>Checked ' + date + "</span>" +
       '<a href="/api/' + e._slug + '/">Details \u2192</a></div></article>';
