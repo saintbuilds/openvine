@@ -1,6 +1,15 @@
 
 (function(){
   "use strict";
+  // Broken favicon -> initials tile, never a broken-image icon.
+  document.addEventListener("error", function(ev){
+    var t = ev.target;
+    if(t && t.tagName === "IMG" && t.classList.contains("fav")){
+      var span = document.createElement("span");
+      span.className = "tile"; span.textContent = t.getAttribute("data-i") || "?";
+      t.replaceWith(span);
+    }
+  }, true);
   var DATA_URL = "/assets/data.json";
   var dataPromise = null;
   function loadData(){
@@ -27,7 +36,7 @@
       (e.cors ? '<span class="badge">CORS open</span>' : "") +
       (e.daily ? '<a class="badge daily" href="/checked-daily/">Checked daily</a>' : "");
     var icon = fav
-      ? '<img class="fav" src="' + fav + '" alt="" loading="lazy">'
+      ? '<img class="fav" src="' + fav + '" alt="" loading="lazy" data-i="' + esc(initials(e.name)) + '">'
       : '<span class="tile">' + esc(initials(e.name)) + "</span>";
     var date = e.last_checked ? e.last_checked.slice(8,10) + " " +
       ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
@@ -62,7 +71,7 @@
     function favFor(e){
       var dom = "";
       try { dom = new URL(e.docs_url).hostname.replace(/^www\./,""); } catch(_){}
-      return favMap[dom] || null;
+      return favMap[dom] ? "/assets/favicons/" + favMap[dom] : null;
     }
     function applySort(list, sort){
       var l = list.slice();

@@ -128,6 +128,13 @@ nav.main a:hover{border-color:var(--ink);background:var(--surface);box-shadow:3p
 .card .tile{display:inline-flex;width:18px;height:18px;border-radius:4px;vertical-align:-3px;
   margin-right:6px;align-items:center;justify-content:center;font-size:11px;font-weight:700;
   color:#fff;background:var(--accent)}
+img.fav{width:18px;height:18px;object-fit:contain;border-radius:4px;vertical-align:-3px;margin-right:6px;flex:none}
+.tile{display:inline-flex;width:18px;height:18px;border-radius:4px;vertical-align:-3px;
+  margin-right:6px;align-items:center;justify-content:center;font-size:11px;font-weight:700;
+  color:#fff;background:var(--accent);flex:none}
+.feat h3{display:flex;align-items:center;gap:8px}
+.feat h3 img.fav,.feat h3 .tile{margin-right:0}
+.hero-try-name img.fav,.hero-try-name .tile{margin-right:0}
 .card p.desc{margin:0 0 10px;font-size:14px;color:var(--body);min-height:42px;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
@@ -337,7 +344,8 @@ form.std .hint{font-size:13px;color:var(--muted);margin:4px 0 0}
   font-size:20px;font-weight:800;color:var(--ink);
   font-variant-numeric:tabular-nums}
 .topmain{flex:1;min-width:0}
-.tophead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.tophead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tophead img.fav,.tophead .tile{margin-right:0}
 .tophead h3{margin:0;font-size:17px}
 .tophead h3 a{color:var(--ink)}
 .tophead .fav{width:18px;height:18px;border-radius:4px;vertical-align:-3px;margin-right:6px}
