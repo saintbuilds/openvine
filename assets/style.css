@@ -24,36 +24,7 @@ header.site{position:sticky;top:0;z-index:20;background:rgba(238,239,233,.88);
 .header-in{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink)}
 .brand:hover{text-decoration:none}
-.logo{display:inline-flex;align-items:baseline;gap:.30em;font-size:20px;font-weight:500;
-  line-height:1;color:var(--ink)}
-.logo.light{color:#EEEFE9}
-.logo .l{display:inline-block;transition:transform .25s var(--ease)}
-.brand:hover .logo .l{transform:translateY(-2px)}
-.brand:hover .logo .l:nth-child(2){transition-delay:.02s}
-.brand:hover .logo .l:nth-child(3){transition-delay:.04s}
-.brand:hover .logo .l:nth-child(4){transition-delay:.06s}
-.brand:hover .logo .l:nth-child(5){transition-delay:.08s}
-.brand:hover .logo .l:nth-child(6){transition-delay:.10s}
-.brand:hover .logo .l:nth-child(7){transition-delay:.12s}
-.brand:hover .logo .l:nth-child(8){transition-delay:.14s}
-.logo-v{position:relative}
-.logo-vine{position:absolute;left:50%;bottom:.55em;width:19px;height:24px;
-  transform:translateX(-40%);pointer-events:none;overflow:visible}
-.logo-vine .sway{transform-origin:12px 30px;animation:logo-sway 3.8s ease-in-out infinite alternate}
-.logo-vine .grow{transform-origin:12px 30px;transition:transform .3s var(--ease)}
-.brand:hover .logo-vine .grow{transform:scale(1.2) rotate(3deg)}
-.logo-vine .leaf{transform-origin:13px 8px;animation:leaf-flutter 3.8s ease-in-out infinite alternate}
-@keyframes logo-sway{from{transform:rotate(-3deg)}to{transform:rotate(4deg)}}
-@keyframes leaf-flutter{from{transform:rotate(-5deg)}to{transform:rotate(6deg)}}
-@media (max-width:620px){
-  .header-in{gap:6px 10px;min-height:0;padding:12px 0 10px}
-  .logo{font-size:17px;gap:.24em}
-  nav.main{margin-left:0;width:100%;gap:4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-  nav.main::-webkit-scrollbar{display:none}
-  nav.main a{font-size:13.5px;padding:6px 10px;white-space:nowrap}
-  .hero h1{font-size:clamp(38px,11vw,52px)}
-  .hero h1 .mark{white-space:normal}
-}
+.brand img.wordmark-img{height:38px;width:auto;max-width:100%;display:block;flex:none}
 .wordmark{font-weight:800;font-size:22px;letter-spacing:.04em}
 .tagline{font-size:12px;color:var(--muted);max-width:300px;line-height:1.3}
 nav.main{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
@@ -208,7 +179,7 @@ footer.site ul{list-style:none;margin:0 0 10px;padding:0;font-size:14.5px}
 footer.site li{padding:2px 0}
 .footbrand{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);
   display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-.footbrand .logo{font-size:17px}
+.footbrand img.wordmark-img{height:32px}
 .footbrand span{font-size:13px;color:var(--muted)}
 /* ---------- site footer: below the methodology, on every page ---------- */
 .site-footer{margin-top:0;padding:44px 0 30px;background:var(--ink);border-top:0;color:#EEEFE9}
@@ -451,4 +422,22 @@ form.std .hint{font-size:13px;color:var(--muted);margin:4px 0 0}
 .submitgrid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
 @media (max-width:900px){.submitgrid{grid-template-columns:1fr}}
 .req{color:var(--cta)}
+
+/* ---------- mobile: meta/checks tables stack, no squeezed columns ---- */
+table.meta.checks-table th{width:24%}
+table.meta.checks-table td:nth-child(2){width:20%;padding-right:16px;font-weight:600}
+.scroll-x{max-width:100%;-webkit-overflow-scrolling:touch}
+@media (max-width:700px){
+  table.meta,table.meta tbody,table.meta tr,table.meta th,table.meta td{display:block;width:auto}
+  table.meta tr{padding:12px 0;border-top:1px solid var(--line)}
+  table.meta tr:first-child{border-top:0;padding-top:2px}
+  table.meta th{white-space:normal;width:auto;padding:0 0 3px;color:var(--ink);font-weight:700}
+  table.meta td{border-top:0;padding:2px 0;overflow-wrap:break-word}
+  table.meta.checks-table th,table.meta.checks-table td:nth-child(2){width:auto}
+  table.meta.checks-table td:nth-child(2){padding-right:0;color:var(--muted)}
+  .changelog li{flex-wrap:wrap;gap:2px 12px}
+  .changelog time{white-space:normal}
+  .health-legend li{flex-wrap:wrap;gap:2px 12px}
+  .static-page h1{overflow-wrap:break-word}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
