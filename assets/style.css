@@ -88,9 +88,48 @@ nav.main a:hover{border-color:var(--ink);background:var(--surface);box-shadow:3p
 .tryrow{font-size:13px;color:var(--muted);margin:8px 0 0}
 .tryrow button{background:none;border:0;padding:0;color:var(--accent-ink);cursor:pointer;font:inherit}
 .filters{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:14px 0}
-.filters label{font-size:13px;color:var(--muted)}
+.filters label,.filters .filter-field{font-size:13px;color:var(--muted);
+  display:inline-flex;align-items:center;gap:8px}
 .filters select{padding:8px 10px;border:1.5px solid var(--ink);border-radius:10px;
   background:var(--surface);color:var(--ink);font-size:14px}
+/* custom dropdown (JS-enhanced select): Sage surface, ink border, offset shadow */
+.ov-dd{position:relative;display:inline-block}
+.ov-dd select{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.ov-dd-btn{display:inline-flex;align-items:center;gap:10px;max-width:100%;
+  padding:8px 12px;border:1.5px solid var(--ink);border-radius:10px;
+  background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:600;
+  cursor:pointer;box-shadow:3px 3px 0 var(--shadowc);
+  transition:transform .15s var(--ease),box-shadow .15s var(--ease)}
+.ov-dd-btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--shadowc)}
+.ov-dd-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ov-dd-btn .ov-dd-val{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ov-dd-btn .ov-dd-chev{flex:none;width:9px;height:9px;border-right:2px solid var(--ink);
+  border-bottom:2px solid var(--ink);transform:rotate(45deg) translateY(-2px);
+  transition:transform .18s var(--ease)}
+.ov-dd.open .ov-dd-btn{background:var(--mint)}
+.ov-dd.open .ov-dd-chev{transform:rotate(225deg) translateY(-1px)}
+.ov-dd-menu{position:absolute;top:calc(100% + 8px);left:0;z-index:60;margin:0;padding:6px;
+  list-style:none;min-width:230px;max-width:min(320px,calc(100vw - 44px));
+  max-height:min(330px,62vh);overflow-y:auto;overscroll-behavior:contain;
+  background:var(--surface);border:1.5px solid var(--ink);border-radius:14px;
+  box-shadow:6px 6px 0 var(--shadowc);scrollbar-width:thin}
+.ov-dd-menu[hidden]{display:none}
+.ov-dd-opt{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:9px;
+  font-size:14.5px;color:var(--ink);cursor:pointer;white-space:nowrap}
+.ov-dd-opt .ov-dd-check{flex:none;width:18px;height:18px;border:1.5px solid var(--ink);
+  border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:800;color:transparent;background:var(--surface)}
+.ov-dd-opt.active{background:var(--mint)}
+.ov-dd-opt[aria-selected="true"]{font-weight:800;background:var(--amber-bg)}
+.ov-dd-opt[aria-selected="true"] .ov-dd-check{background:var(--accent);
+  border-color:var(--accent);color:#fff}
+.ov-dd-opt:focus{outline:none}
+@media (max-width:620px){
+  .filters{gap:10px}
+  .ov-dd-btn{padding:9px 12px}
+  .ov-dd-menu{min-width:min(260px,calc(100vw - 44px))}
+  .ov-dd-opt{padding:12px}
+}
 .seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:10px;overflow:hidden}
 .seg button{padding:8px 12px;border:0;background:var(--surface);cursor:pointer;font-size:14px;color:var(--ink)}
 .seg button.active{background:var(--accent);color:#fff}
