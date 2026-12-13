@@ -1,23 +1,6 @@
 
 (function(){
   "use strict";
-  // ---- theme toggle (choice stored, system preference is the default)
-  var themeBtn = document.getElementById("theme-toggle");
-  function syncThemeBtn(){
-    if(!themeBtn) return;
-    var dark = document.documentElement.getAttribute("data-theme") === "dark";
-    themeBtn.textContent = dark ? "Light" : "Dark";
-    themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
-  }
-  if(themeBtn){
-    syncThemeBtn();
-    themeBtn.addEventListener("click", function(){
-      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      document.documentElement.setAttribute("data-theme", next);
-      try { localStorage.setItem("openvine-theme", next); } catch(_){}
-      syncThemeBtn();
-    });
-  }
   var DATA_URL = "/assets/data.json";
   var dataPromise = null;
   function loadData(){
