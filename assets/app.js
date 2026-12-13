@@ -113,7 +113,7 @@
       sync();
     });
   })();
-  var DATA_URL = "/assets/data.json";
+  var DATA_URL = "/assets/data.json?v=20261213g";
   var dataPromise = null;
   function loadData(){
     if(!dataPromise){

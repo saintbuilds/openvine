@@ -129,8 +129,6 @@
 <url><loc>https://openvine.vercel.app/page/51/</loc><priority>0.6</priority></url>
 <url><loc>https://openvine.vercel.app/page/52/</loc><priority>0.6</priority></url>
 <url><loc>https://openvine.vercel.app/page/53/</loc><priority>0.6</priority></url>
-<url><loc>https://openvine.vercel.app/page/54/</loc><priority>0.6</priority></url>
-<url><loc>https://openvine.vercel.app/page/55/</loc><priority>0.6</priority></url>
 <url><loc>https://openvine.vercel.app/api/ai-economics-tools/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ai-model-watch/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ai-rate-card/</loc><priority>0.7</priority></url>
@@ -217,7 +215,6 @@
 <url><loc>https://openvine.vercel.app/api/exchangerate-api-open-access/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/filingfirehose/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/floorguard/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/frankfurter-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/grizzly-bulls/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/india-gst-hsn-sac/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/indian-bank-data-api/</loc><priority>0.7</priority></url>
@@ -270,7 +267,6 @@
 <url><loc>https://openvine.vercel.app/api/weathertotals/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/world-time-weather/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/wttr-in/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/wttr-in-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/au-odds/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ball-ranks/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/balldontlie/</loc><priority>0.7</priority></url>
@@ -321,14 +317,12 @@
 <url><loc>https://openvine.vercel.app/api/geo-api-gouv-fr/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/geoapi/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/geocode-xyz/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/geocode-xyz-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/geographql/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/geojs/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/geoplugin/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/graph-countries/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/hackmyip/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/hellosalut/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/hellosalut-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ip-2-country/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ip-address-details/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ip-location/</loc><priority>0.7</priority></url>
@@ -353,7 +347,6 @@
 <url><loc>https://openvine.vercel.app/api/nominatim-openstreetmap/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/onwater/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/open-topo-data/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/open-topo-data-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/open-meteo-elevation/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/open-meteo-geocoding/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/openplz-api/</loc><priority>0.7</priority></url>
@@ -381,13 +374,12 @@
 <url><loc>https://openvine.vercel.app/api/axolotl/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/breed-health-score/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/cat-facts/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/cat-facts-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/cat-facts-catfact-ninja/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/cataas/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/dog-api/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/dog-ceo/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/dog-facts/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/dog-facts-2/</loc><priority>0.7</priority></url>
+<url><loc>https://openvine.vercel.app/api/dog-facts-kinduff/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/dogs/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/fishwatch/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/http-cat/</loc><priority>0.7</priority></url>
@@ -402,7 +394,6 @@
 <url><loc>https://openvine.vercel.app/api/random-dog/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/randomduck/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/randomfox/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/randomfox-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/rescuegroups/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/shibe-online/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/the-cat-api/</loc><priority>0.7</priority></url>
@@ -513,14 +504,10 @@
 <url><loc>https://openvine.vercel.app/api/kalenderblick/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/mother-s-day-calendar/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/nager-date/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/nager-date-2/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/nager-date-3/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/namedays-calendar/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/non-working-days/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/non-working-days-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/non-working-days-ics/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/openholidays-api/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/openholidays-api-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/russian-calendar/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/salahtable/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/the-calendar/</loc><priority>0.7</priority></url>
@@ -570,7 +557,6 @@
 <url><loc>https://openvine.vercel.app/api/dahono-free-proxy/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/dicebear/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/digitalocean-status/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/digitalocean-status-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/digmyname/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/discord-timestamp-generator/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/domain-info-by-lifestep/</loc><priority>0.7</priority></url>
@@ -605,10 +591,8 @@
 <url><loc>https://openvine.vercel.app/api/icanhazip/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ifttt/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/image-charts/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/image-charts-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/index-agentica/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ipapi-is/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/ipgeo-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ipinfo/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/iplocate-io/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/jmespath-free-api/</loc><priority>0.7</priority></url>
@@ -616,7 +600,6 @@
 <url><loc>https://openvine.vercel.app/api/jsdelivr-data-api/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/json-2-jsonp/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/jsonplaceholder/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/jsonplaceholder-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/keyvalue/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/kroki/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/latest/</loc><priority>0.7</priority></url>
@@ -634,9 +617,7 @@
 <url><loc>https://openvine.vercel.app/api/nationalize-io/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/nerdulator/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/networkcalc/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/not-human-search-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/npm-registry/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/npm-registry-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/nuget/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/nvd-cve-api/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/oopspam/</loc><priority>0.7</priority></url>
@@ -656,8 +637,6 @@
 <url><loc>https://openvine.vercel.app/api/public-apis/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/pypi-json-api/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/pythonium/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/qr-code/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/qr-code-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/qr-code-by-lifestep/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/qr-code-crafter/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/qr-kept/</loc><priority>0.7</priority></url>
@@ -679,7 +658,6 @@
 <url><loc>https://openvine.vercel.app/api/sonar/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/sqlable/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/statically/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/the-color-api-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/the-networkery/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/theqrcode/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/thunder-client/</loc><priority>0.7</priority></url>
@@ -778,11 +756,9 @@
 <url><loc>https://openvine.vercel.app/api/exactcup/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/fiberup-fiber-database/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/fruityvice/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/fruityvice-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/healthyfastfood/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/indiarestros/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/open-food-facts/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/open-food-facts-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/punkapi/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/racion/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/seed-oil-tracker/</loc><priority>0.7</priority></url>
@@ -800,7 +776,6 @@
 <url><loc>https://openvine.vercel.app/api/call-of-duty-mobile/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/cardz-marketcap/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/cheapshark/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/cheapshark-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/chess-com/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/chess-com-published-data/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/chuck-norris-jokes/</loc><priority>0.7</priority></url>
@@ -832,7 +807,6 @@
 <url><loc>https://openvine.vercel.app/api/hytale/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/icanhazdadjoke/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/jokeapi/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/jokeapi-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/jokes/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/l2-calendar/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/magic-the-gathering/</loc><priority>0.7</priority></url>
@@ -900,11 +874,8 @@
 <url><loc>https://openvine.vercel.app/api/editalmd/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/election/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/epa/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/epa-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/eu-vat-rates-by-commodity-code/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/federal-register/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/federal-register-2/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/federal-register-3/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/india-gi-tags/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/india-lgd-index/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/indian-mandi-prices/</loc><priority>0.7</priority></url>
@@ -971,7 +942,7 @@
 <url><loc>https://openvine.vercel.app/api/coronavirus-in-the-uk/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/covid-tracking-project/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/covid-19/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/covid-19-2/</loc><priority>0.7</priority></url>
+<url><loc>https://openvine.vercel.app/api/covid-19-m-media-group/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/covid-19-government-response/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/covid-19-india/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/covid-19-jhu-csse/</loc><priority>0.7</priority></url>
@@ -988,7 +959,6 @@
 <url><loc>https://openvine.vercel.app/api/icd-10-codes/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/lapis/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/longevity-world-cup/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/longevity-world-cup-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/medlineplus-genetics/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/nppes/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/open-data-nhs-scotland/</loc><priority>0.7</priority></url>
@@ -999,10 +969,8 @@
 <url><loc>https://openvine.vercel.app/api/rxnorm/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/trtcompare/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/urgences-qu-bec/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/urgences-qu-bec-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/verified-supplement-data/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ai-dev-jobs/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/ai-dev-jobs-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ai-trainer-work/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/artificial-intelligence-jobs/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/curatorsearch/</loc><priority>0.7</priority></url>
@@ -1039,7 +1007,6 @@
 <url><loc>https://openvine.vercel.app/api/static-radio/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/verome/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/country-is/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/geojs-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/google-public-dns-over-https/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ipify/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ipwho-is/</loc><priority>0.7</priority></url>
@@ -1155,7 +1122,6 @@
 <url><loc>https://openvine.vercel.app/api/they-said-so-quotes/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/traitify/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/tronalddump-io/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/zen-quotes/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/areacodecheck/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/phone-specification/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/cropden/</loc><priority>0.7</priority></url>
@@ -1200,7 +1166,6 @@
 <url><loc>https://openvine.vercel.app/api/disease-sh/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ena/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/gbif/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/gbif-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/idigbio/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/inaturalist/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/inspirehep-net/</loc><priority>0.7</priority></url>
@@ -1220,13 +1185,10 @@
 <url><loc>https://openvine.vercel.app/api/nasa-image-and-video-library/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ncbi-e-utilities/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/newton/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/newton-2/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/newton-3/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/obis/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/oliver-s-mtor-atlas/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/open-notify/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/open-science-framework/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/openfda-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/pubchem-pug-rest/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/rcsb-pdb/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/remote-calc/</loc><priority>0.7</priority></url>
@@ -1234,7 +1196,6 @@
 <url><loc>https://openvine.vercel.app/api/semantic-scholar/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/share/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/solar-system-opendata/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/spaceflight-news-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/spacex/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/starport/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/sunrise-and-sunset/</loc><priority>0.7</priority></url>
@@ -1279,7 +1240,6 @@
 <url><loc>https://openvine.vercel.app/api/tanod/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/uk-police/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/urlhaus/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/urlhaus-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/vpndetection/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/arc/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/birkinbagstock/</loc><priority>0.7</priority></url>
@@ -1311,7 +1271,6 @@
 <url><loc>https://openvine.vercel.app/api/bacon-ipsum/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/beeceptor-s-crud-apis/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/dicebear-avatars/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/dummyjson-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/english-random-words/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/fakenamely/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/fakerapi/</loc><priority>0.7</priority></url>
@@ -1427,7 +1386,6 @@
 <url><loc>https://openvine.vercel.app/api/mcu-countdown/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/movie-quote/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/owen-wilson-wow/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/potter-db/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/ron-swanson-quotes/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/shoof-aflam/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/shrek-quotes/</loc><priority>0.7</priority></url>
@@ -1437,7 +1395,6 @@
 <url><loc>https://openvine.vercel.app/api/stranger-things-quotes/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/stromberg-quotes/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/swapi/</loc><priority>0.7</priority></url>
-<url><loc>https://openvine.vercel.app/api/swapi-2/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/swapi-graphql/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/the-subtitle-database/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/thronesapi/</loc><priority>0.7</priority></url>
