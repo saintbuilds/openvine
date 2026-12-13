@@ -39,7 +39,7 @@
       '<div class="healthbar" aria-hidden="true"><span style="width:' + e.health_score + '%"></span></div>' +
       '<div class="badges">' + badges + "</div>" +
       '<div class="foot"><span>Checked ' + date + "</span>" +
-      '<a href="/api/' + e._slug + '/">Details \u2192</a></div></article>';
+      '<a tabindex="-1" aria-hidden="true" href="/api/' + e._slug + '/">Details \u2192</a></div></article>';
   }
   function initials(name){
     var w = name.match(/[A-Za-z0-9]+/g) || ["?"];
