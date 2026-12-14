@@ -113,7 +113,7 @@
       sync();
     });
   })();
-  var DATA_URL = "/assets/data.json?v=20261214a";
+  var DATA_URL = "/assets/data.json?v=20261214b";
   var dataPromise = null;
   function loadData(){
     if(!dataPromise){
@@ -464,20 +464,34 @@
         .then(reset, reset);
     });
   }
-  // ---- Submit form -> mailto
+  // ---- Submit form -> Cloudflare Worker (stored in KV, no mail app)
   var submitForm = document.getElementById("submit-form");
   if(submitForm){
     submitForm.addEventListener("submit", function(ev){
       ev.preventDefault();
       var g = function(id){ var el = document.getElementById(id); return el ? el.value.trim() : ""; };
-      var name = g("f-name"), docs = g("f-docs"), desc = g("f-desc"),
-          cat = g("f-cat"), auth = g("f-auth");
-      var subject = "[OPENVINE] API submission: " + name;
-      var body = "Hi,\n\nI\u2019d like to suggest an API for OPENVINE.\n\n" +
-        "Name: " + name + "\nDocumentation URL: " + docs + "\nDescription: " + desc +
-        "\nCategory: " + cat + "\nAuthentication: " + auth + "\n\nThanks!";
-      window.location.href = "mailto:hello.openvine@gmail.com?subject=" +
-        encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      var btn = document.getElementById("f-submit");
+      var note = document.getElementById("f-note");
+      btn.disabled = true;
+      btn.textContent = "Sending...";
+      fetch("https://openvine-submit.saintbuilds.workers.dev/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: g("f-name"), docs: g("f-docs"), desc: g("f-desc"),
+          category: g("f-cat"), auth: g("f-auth"), email: g("f-email"),
+          website: g("f-website")
+        })
+      }).then(function(r){
+        if(!r.ok) throw new Error("bad status");
+        submitForm.reset();
+        btn.textContent = "Sent, thanks!";
+        note.textContent = "Got it. We check every submission by hand before it appears.";
+      }).catch(function(){
+        btn.disabled = false;
+        btn.textContent = "Submit API";
+        note.textContent = "That did not go through. Try again, or email hello.openvine@gmail.com.";
+      });
     });
   }
   // ---- Report dead API -> mailto
