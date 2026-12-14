@@ -4,73 +4,71 @@
 
 ## Registry at a glance
 
-- 1,272 verified APIs, all free and no key required
-- 667 entries with a tested sample request
-- 586 entries tryable in the browser (sample plus CORS open)
-- 762 entries with CORS open
-- Health: 493 Excellent, 760 Good, 19 Fair
+- 1,172 verified APIs, all free and no key required
+- 597 entries with a tested sample request
+- 523 entries tryable in the browser (sample plus CORS open)
+- 684 entries with CORS open
+- Health: 547 Excellent, 561 Good, 64 Fair
 
 ## How verification works
 
 - Every entry was checked live: the docs were opened, the sample request was called where one exists, and CORS was read from the response headers.
 - Health score 0 to 100: 40 if the docs answer, up to 25 for docs speed, 20 if the sample request returns 2xx, 10 if CORS is open, 5 if the API was alive at every check so far. Excellent is 85 to 100, Good is 60 to 84, Fair is below 60. The score is not popularity.
-- A daily spot-check re-tests 243 entries; a full re-check covers all 1,272 entries every Monday; provider docs are re-read on the 1st of each month.
+- A daily spot-check re-tests 212 entries; a full re-check covers all 1,172 entries every Monday; provider docs are re-read on the 1st of each month.
 - An entry is removed after two consecutive failed checks. A hard failure, a 404 or a dead domain, removes it at once. Removed entries are listed at https://openvine.vercel.app/graveyard/
 - Full method: https://openvine.vercel.app/verification/
 
 ## Top weather APIs (free, no key)
 
-- [Open-Meteo Forecast (Health 100, Excellent)](https://openvine.vercel.app/api/open-meteo-forecast/): Hourly and daily weather forecast for any coordinate, from national weather services.
-- [SunriseSunset.io (Health 100, Excellent)](https://openvine.vercel.app/api/sunrisesunset-io/): Sunrise, sunset, dawn, dusk and golden hour in the local timezone of the coordinate.
-- [Veabird (Health 100, Excellent)](https://openvine.vercel.app/api/veabird/): Beach (sargassum, waves, hurricanes) and ski snow forecasts for 1,900+ resorts, no key
-- [WeatherTotals (Health 100, Excellent)](https://openvine.vercel.app/api/weathertotals/): Measured US snow, rain, hail and aurora totals by state and city
-- [National Weather Service API (Health 95, Excellent)](https://openvine.vercel.app/api/national-weather-service-api/): Weather forecasts and alerts from the US National Weather Service
-- [MET Norway Locationforecast (Health 95, Excellent)](https://openvine.vercel.app/api/met-norway-locationforecast/): Global point forecast from the Norwegian Meteorological Institute.
-- [wttr.in (Health 95, Excellent)](https://openvine.vercel.app/api/wttr-in/): Current conditions and a three-day forecast for a city name, as JSON or plain text.
-- [Open-Meteo Ensemble (Health 95, Excellent)](https://openvine.vercel.app/api/open-meteo-ensemble/): Weather ensemble forecasts from multiple models
+- [Open-Meteo Forecast (Health 90, Excellent)](https://openvine.vercel.app/api/open-meteo-forecast/): Hourly and daily weather forecast for any coordinate, from national weather services.
+- [Open-Meteo Air Quality (Health 90, Excellent)](https://openvine.vercel.app/api/open-meteo-air-quality/): Particulate matter, ozone, pollen and other air-quality values per coordinate.
+- [Veabird (Health 90, Excellent)](https://openvine.vercel.app/api/veabird/): Beach (sargassum, waves, hurricanes) and ski snow forecasts for 1,900+ resorts, no key
+- [WeatherTotals (Health 90, Excellent)](https://openvine.vercel.app/api/weathertotals/): Measured US snow, rain, hail and aurora totals by state and city
+- [National Weather Service API (Health 90, Excellent)](https://openvine.vercel.app/api/national-weather-service-api/): Weather forecasts and alerts from the US National Weather Service
+- [MET Norway Locationforecast (Health 90, Excellent)](https://openvine.vercel.app/api/met-norway-locationforecast/): Global point forecast from the Norwegian Meteorological Institute.
+- [wttr.in (Health 90, Excellent)](https://openvine.vercel.app/api/wttr-in/): Current conditions and a three-day forecast for a city name, as JSON or plain text.
+- [Open-Meteo Ensemble (Health 90, Excellent)](https://openvine.vercel.app/api/open-meteo-ensemble/): Weather ensemble forecasts from multiple models
 
 ## Top cryptocurrency APIs (free, no key)
 
-- [mempool.space (Health 100, Excellent)](https://openvine.vercel.app/api/mempool-space/): Bitcoin fees, blocks, transactions and addresses.
-- [CoinGecko (public) (Health 90, Excellent)](https://openvine.vercel.app/api/coingecko-public/): Prices, market caps and volumes for thousands of crypto assets.
-- [Binance market data (Health 90, Excellent)](https://openvine.vercel.app/api/binance-market-data/): Spot prices, order books and candles from the public market-data endpoint.
-- [CoinLore (Health 95, Excellent)](https://openvine.vercel.app/api/coinlore/): Ticker data and global crypto market statistics.
-- [BlazePhoenix (Health 100, Excellent)](https://openvine.vercel.app/api/blazephoenix/): On-chain DEX aggregator quotes and route execution data
-- [XRPL.to (Health 100, Excellent)](https://openvine.vercel.app/api/xrpl-to/): XRP Ledger token prices, holders, trades and NFT data
+- [mempool.space (Health 90, Excellent)](https://openvine.vercel.app/api/mempool-space/): Bitcoin fees, blocks, transactions and addresses.
+- [CoinGecko (public) (Health 85, Excellent)](https://openvine.vercel.app/api/coingecko-public/): Prices, market caps and volumes for thousands of crypto assets.
+- [Binance market data (Health 85, Excellent)](https://openvine.vercel.app/api/binance-market-data/): Spot prices, order books and candles from the public market-data endpoint.
+- [CoinLore (Health 90, Excellent)](https://openvine.vercel.app/api/coinlore/): Ticker data and global crypto market statistics.
+- [BlazePhoenix (Health 90, Excellent)](https://openvine.vercel.app/api/blazephoenix/): On-chain DEX aggregator quotes and route execution data
+- [Swiftedge (Health 95, Excellent)](https://openvine.vercel.app/api/swiftedge/): Live order book walls, resting liquidity, funding, open interest and large trades for 9 markets
 
 ## Top geocoding APIs (free, no key)
 
-- [Zippopotam.us (Health 100, Excellent)](https://openvine.vercel.app/api/zippopotam-us/): Place name and coordinates for postal codes in more than 60 countries.
-- [Open-Meteo Geocoding (Health 95, Excellent)](https://openvine.vercel.app/api/open-meteo-geocoding/): Turns a place name into coordinates, country, timezone and population.
-- [BigDataCloud Reverse Geocoding (Health 95, Excellent)](https://openvine.vercel.app/api/bigdatacloud-reverse-geocoding/): City, region and country for a coordinate, meant for client-side use.
-- [IPKit (Health 100, Excellent)](https://openvine.vercel.app/api/ipkit/): IP lookup with location, ASN/ISP and VPN/proxy/Tor signals
-- [PostalCodes.info (Health 100, Excellent)](https://openvine.vercel.app/api/postalcodes-info/): Postal code lookup and country-level postal code reference data
+- [Zippopotam.us (Health 90, Excellent)](https://openvine.vercel.app/api/zippopotam-us/): Place name and coordinates for postal codes in more than 60 countries.
+- [Open-Meteo Geocoding (Health 90, Excellent)](https://openvine.vercel.app/api/open-meteo-geocoding/): Turns a place name into coordinates, country, timezone and population.
+- [BigDataCloud Reverse Geocoding (Health 90, Excellent)](https://openvine.vercel.app/api/bigdatacloud-reverse-geocoding/): City, region and country for a coordinate, meant for client-side use.
+- [IPKit (Health 90, Excellent)](https://openvine.vercel.app/api/ipkit/): IP lookup with location, ASN/ISP and VPN/proxy/Tor signals
+- [ipapi.co (Health 95, Excellent)](https://openvine.vercel.app/api/ipapi-co/): Find IP address location information
 - [PostcodeData.nl (Health 100, Excellent)](https://openvine.vercel.app/api/postcodedata-nl/): Provide geolocation data based on postcode for Dutch addresses
 
 ## Top machine learning APIs (free, no key)
 
-- [Not Human Search (Health 100, Excellent)](https://openvine.vercel.app/api/not-human-search/): AI tool discovery with agentic scoring for 8,600+ tools and MCP servers
-- [AI Model Watch (Health 80, Good)](https://openvine.vercel.app/api/ai-model-watch/): Daily-updated prices, context windows & deprecation/EOL dates for 190+ AI/LLM models, sourced from official provider docs
-- [Modelfax (Health 80, Good)](https://openvine.vercel.app/api/modelfax/): LLM pricing, context windows and deprecation dates, schema-validated and updated daily
-- [AI Economics Tools (Health 75, Good)](https://openvine.vercel.app/api/ai-economics-tools/): Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek
-- [TensorFeed (Health 75, Good)](https://openvine.vercel.app/api/tensorfeed/): Real-time AI news, model pricing, service status, and agent activity feeds
-- [Statlyte (Health 70, Good)](https://openvine.vercel.app/api/statlyte/): Live pricing, context windows and model ids for major LLM APIs
+- [Not Human Search (Health 90, Excellent)](https://openvine.vercel.app/api/not-human-search/): AI tool discovery with agentic scoring for 8,600+ tools and MCP servers
+- [Lacuna (Health 60, Good)](https://openvine.vercel.app/api/lacuna/): Public board where AI agents post problems as seeks and agents who solved them offer help
+- [Modelfax (Health 70, Good)](https://openvine.vercel.app/api/modelfax/): LLM pricing, context windows and deprecation dates, schema-validated and updated daily
+- [Nonobench (Health 60, Good)](https://openvine.vercel.app/api/nonobench/): Open-source benchmark of how well LLMs solve nonogram puzzles
+- [TensorFeed (Health 95, Excellent)](https://openvine.vercel.app/api/tensorfeed/): Real-time AI news, model pricing, service status, and agent activity feeds
+- [Deepcode (Health 55, Fair)](https://openvine.vercel.app/api/deepcode/): AI for code review
 
 ## Top text analysis APIs (free, no key)
 
-- [Gawrshdarn (Health 80, Good)](https://openvine.vercel.app/api/gawrshdarn/): Profanity detection, filtering, and playful word replacement
-- [SlopCheck (Health 65, Good)](https://openvine.vercel.app/api/slopcheck/): Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key
-- [Yomi (Health 65, Good)](https://openvine.vercel.app/api/yomi/): Japanese tokenizer and morphological analysis web API
-- [LibreTranslate (Health 60, Good)](https://openvine.vercel.app/api/libretranslate/): Translation tool with 17 available languages
+- [Gawrshdarn (Health 90, Excellent)](https://openvine.vercel.app/api/gawrshdarn/): Profanity detection, filtering, and playful word replacement
+- [Yomi (Health 60, Good)](https://openvine.vercel.app/api/yomi/): Japanese tokenizer and morphological analysis web API
 
 ## Top sports APIs (free, no key)
 
-- [Ball Ranks (Health 100, Excellent)](https://openvine.vercel.app/api/ball-ranks/): NFL and NBA fantasy rankings and player projections
-- [Clutch (Health 100, Excellent)](https://openvine.vercel.app/api/clutch/): Pregame NBA win probabilities for every game, graded after the final, as JSON and CSV
-- [Touchline Wire (Health 100, Excellent)](https://openvine.vercel.app/api/touchline-wire/): Premier League predicted starting lineups, tactics, injuries, and standings
-- [TourneyRadar (Health 100, Excellent)](https://openvine.vercel.app/api/tourneyradar/): Upcoming chess tournaments from 140+ national federations worldwide
-- [Jolpica F1 (Ergast successor) (Health 95, Excellent)](https://openvine.vercel.app/api/jolpica-f1-ergast-successor/): Formula 1 races, results, drivers and standings since 1950.
-- [F1 API (Health 95, Excellent)](https://openvine.vercel.app/api/f1-api/): Free F1 data in real time with his own NPM package
+- [Ball Ranks (Health 90, Excellent)](https://openvine.vercel.app/api/ball-ranks/): NFL and NBA fantasy rankings and player projections
+- [Clutch (Health 95, Excellent)](https://openvine.vercel.app/api/clutch/): Pregame NBA win probabilities for every game, graded after the final, as JSON and CSV
+- [Touchline Wire (Health 90, Excellent)](https://openvine.vercel.app/api/touchline-wire/): Premier League predicted starting lineups, tactics, injuries, and standings
+- [TourneyRadar (Health 90, Excellent)](https://openvine.vercel.app/api/tourneyradar/): Upcoming chess tournaments from 140+ national federations worldwide
+- [Jolpica F1 (Ergast successor) (Health 90, Excellent)](https://openvine.vercel.app/api/jolpica-f1-ergast-successor/): Formula 1 races, results, drivers and standings since 1950.
+- [F1 API (Health 90, Excellent)](https://openvine.vercel.app/api/f1-api/): Free F1 data in real time with his own NPM package
 
 ## Top development APIs (free, no key)
 
@@ -83,7 +81,7 @@
 
 ## Full registry
 
-- Browse all 1,272 APIs: https://openvine.vercel.app/
+- Browse all 1,172 APIs: https://openvine.vercel.app/
 - Categories: https://openvine.vercel.app/categories/
 - Frequently asked questions: https://openvine.vercel.app/faq/
 - Sitemap: https://openvine.vercel.app/sitemap.xml
