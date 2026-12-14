@@ -4,17 +4,17 @@
 
 ## Registry at a glance
 
-- 1,172 verified APIs, all free and no key required
-- 597 entries with a tested sample request
-- 523 entries tryable in the browser (sample plus CORS open)
-- 684 entries with CORS open
-- Health: 547 Excellent, 561 Good, 64 Fair
+- 1,174 verified APIs, all free and no key required
+- 599 entries with a tested sample request
+- 524 entries tryable in the browser (sample plus CORS open)
+- 685 entries with CORS open
+- Health: 548 Excellent, 562 Good, 64 Fair
 
 ## How verification works
 
 - Every entry was checked live: the docs were opened, the sample request was called where one exists, and CORS was read from the response headers.
 - Health score 0 to 100: 40 if the docs answer, up to 25 for docs speed, 20 if the sample request returns 2xx, 10 if CORS is open, 5 if the API was alive at every check so far. Excellent is 85 to 100, Good is 60 to 84, Fair is below 60. The score is not popularity.
-- A daily spot-check re-tests 212 entries; a full re-check covers all 1,172 entries every Monday; provider docs are re-read on the 1st of each month.
+- A daily spot-check re-tests 212 entries; a full re-check covers all 1,174 entries every Monday; provider docs are re-read on the 1st of each month.
 - An entry is removed after two consecutive failed checks. A hard failure, a 404 or a dead domain, removes it at once. Removed entries are listed at https://openvine.vercel.app/graveyard/
 - Full method: https://openvine.vercel.app/verification/
 
@@ -81,7 +81,7 @@
 
 ## Full registry
 
-- Browse all 1,172 APIs: https://openvine.vercel.app/
+- Browse all 1,174 APIs: https://openvine.vercel.app/
 - Categories: https://openvine.vercel.app/categories/
 - Frequently asked questions: https://openvine.vercel.app/faq/
 - Sitemap: https://openvine.vercel.app/sitemap.xml

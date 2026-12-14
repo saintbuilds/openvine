@@ -145,6 +145,7 @@
 <url><loc>https://openvine.vercel.app/api/coinpaprika/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/coinranking/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/coinxview/</loc><priority>0.7</priority></url>
+<url><loc>https://openvine.vercel.app/api/copy-top/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/cryptapi/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/cryptokeyhole/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/dexpaprika/</loc><priority>0.7</priority></url>
@@ -165,6 +166,7 @@
 <url><loc>https://openvine.vercel.app/api/sochain/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/sololuck/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/swiftedge/</loc><priority>0.7</priority></url>
+<url><loc>https://openvine.vercel.app/api/tronixrent/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/tronorb/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/wealthville/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/whitebit/</loc><priority>0.7</priority></url>
