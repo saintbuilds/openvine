@@ -14,7 +14,7 @@
 
 - Every entry was checked live: the docs were opened, the sample request was called where one exists, and CORS was read from the response headers.
 - Health score 0 to 100: 40 if the docs answer, up to 25 for docs speed, 20 if the sample request returns 2xx, 10 if CORS is open, 5 if the API was alive at every check so far. Excellent is 85 to 100, Good is 60 to 84, Fair is below 60. The score is not popularity.
-- The full catalog of 1,136 entries is re-checked periodically, most recently on 28 December 2026. A daily spot-check ran until 15 December 2026 and is paused.
+- The full catalog of 1,136 entries is re-checked weekly on Mondays, most recently on 28 December 2026. A daily spot-check runs every day at 07:00 WITA, and provider docs are re-checked monthly on the 1st.
 - An entry is removed after two consecutive failed checks. A hard failure, a 404 or a dead domain, removes it at once. Removed entries are listed at https://openvine.vercel.app/graveyard/
 - Full method: https://openvine.vercel.app/verification/
 
