@@ -657,6 +657,7 @@
 <url><loc>https://openvine.vercel.app/api/yo-momma-jokes/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/co2-offset/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/danish-data-service-energi/</loc><priority>0.7</priority></url>
+<url><loc>https://openvine.vercel.app/api/elek-romania-prosumer/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/kanari/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/luchtmeetnet/</loc><priority>0.7</priority></url>
 <url><loc>https://openvine.vercel.app/api/open-meteo/</loc><priority>0.7</priority></url>
