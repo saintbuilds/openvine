@@ -541,4 +541,7 @@ body.searching .picks,body.searching .hero-mcp{display:none}
 .hero-mcp .sample + .sample{margin-top:10px}
 .mcp-label{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;
   text-transform:uppercase;color:#9AA3B2;margin:0 0 6px}
+.mcp-badge{margin-top:14px}
+.mcp-badge a{display:inline-block;max-width:100%}
+.mcp-badge img{display:block;max-width:100%;height:auto;border-radius:12px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
