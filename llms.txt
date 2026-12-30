@@ -6,9 +6,9 @@
 
 - 1,137 verified APIs, all free and no key required
 - 603 entries with a tested sample request
-- 526 entries tryable in the browser (sample plus CORS open)
-- 673 entries with CORS open
-- Health: 444 Excellent, 543 Good, 150 Fair
+- 525 entries tryable in the browser (sample plus CORS open)
+- 672 entries with CORS open
+- Health: 443 Excellent, 544 Good, 150 Fair
 
 ## How verification works
 
